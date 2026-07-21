@@ -1,0 +1,25 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS v4 — Define design tokens como variáveis CSS nativas dentro do tema."
+    },
+    {
+      "name": "@utility",
+      "description": "Tailwind CSS v4 — Define uma classe utilitária personalizada."
+    },
+    {
+      "name": "@variant",
+      "description": "Tailwind CSS v4 — Define uma variante personalizada (hover, dark, etc.)."
+    },
+    {
+      "name": "@source",
+      "description": "Tailwind CSS v4 — Especifica fontes de conteúdo adicionais para geração de classes."
+    },
+    {
+      "name": "@plugin",
+      "description": "Tailwind CSS v4 — Importa um plugin do Tailwind."
+    }
+  ]
+}
