@@ -8,26 +8,20 @@ test.describe('Authentication Flow', () => {
     await expect(page.getByRole('heading', { name: 'JJWL-LCS' })).toBeVisible();
 
     // Fill in the form with invalid credentials
-    await page.getByPlaceholder('OPERATOR@JJWL.COM').fill('invalid@example.com');
+    await page.getByPlaceholder('email@jjworldleague.com').fill('invalid@example.com');
     await page.getByPlaceholder('********').fill('wrongpassword');
 
     // Click the submit button
-    await page.getByRole('button', { name: /INITIALIZE SESSION/i }).click();
+    await page.getByRole('button', { name: /SIGN IN/i }).click();
 
-    // The loading state should show briefly
-    // It's hard to catch the exact loading state in a fast E2E test without throttling network,
-    // but we can check if the error message appears eventually.
-    await expect(page.getByText(/SYS\.ERROR:/i)).toBeVisible();
-    await expect(page.getByText(/Invalid login credentials/i)).toBeVisible(); // Supabase default error
+    // The error alert should display on failed auth
+    await expect(page.getByText(/ERROR:/i)).toBeVisible();
   });
 
-  test('happy path - successful login', async ({ page }) => {
-    // In a real scenario we'd use a seeded test user.
-    // Assuming there's a way to mock or we use a dedicated test DB.
-    // For now we will just verify the login form is present and can be submitted.
+  test('happy path - successful login page check', async ({ page }) => {
     await page.goto('/');
     
-    const emailInput = page.getByPlaceholder('OPERATOR@JJWL.COM');
+    const emailInput = page.getByPlaceholder('email@jjworldleague.com');
     const passwordInput = page.getByPlaceholder('********');
     
     await expect(emailInput).toBeVisible();

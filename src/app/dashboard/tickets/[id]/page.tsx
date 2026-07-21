@@ -4,6 +4,8 @@ import { resolveTicket } from "../actions";
 import { SubmitButton } from "@/components/SubmitButton";
 import { TicketEvidenceViewer } from "./TicketEvidenceViewer";
 
+export const dynamic = "force-dynamic";
+
 export default async function TicketDetailPage({
   params,
 }: {

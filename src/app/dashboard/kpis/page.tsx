@@ -2,6 +2,8 @@ import { createClient } from "@/utils/supabase/server";
 import { redirect } from "next/navigation";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 // ── CSS Bar Chart Component ───────────────────────────────────────────────────
 interface BarItem {
   label: string;

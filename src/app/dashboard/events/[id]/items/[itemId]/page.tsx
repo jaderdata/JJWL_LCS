@@ -4,6 +4,8 @@ import { SmartTrackingInput } from "@/components/SmartTrackingInput";
 import { SubmitButton } from "@/components/SubmitButton";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 export default async function EditItemPage({
   params,
 }: {

@@ -1,9 +1,5 @@
 "use client";
 
-import jsPDF from "jspdf";
-import autoTable from "jspdf-autotable";
-import Papa from "papaparse";
-
 interface ExportItem {
   id: string;
   eventName?: string;
@@ -17,9 +13,9 @@ interface ExportItem {
 
 export function ExportButtons({ itemsData, userName }: { itemsData: ExportItem[], userName: string }) {
   
-  const handleExportCSV = () => {
-    // Export Items
+  const handleExportCSV = async () => {
     if (itemsData && itemsData.length > 0) {
+      const { default: Papa } = await import("papaparse");
       const csvData = itemsData.map(item => ({
         Event: item.eventName || "N/A",
         Name: item.name,
@@ -38,10 +34,12 @@ export function ExportButtons({ itemsData, userName }: { itemsData: ExportItem[]
       link.click();
       document.body.removeChild(link);
     }
-
   };
 
-  const handleExportPDF = () => {
+  const handleExportPDF = async () => {
+    const { default: jsPDF } = await import("jspdf");
+    const { default: autoTable } = await import("jspdf-autotable");
+
     const doc = new jsPDF("landscape");
 
     // Title

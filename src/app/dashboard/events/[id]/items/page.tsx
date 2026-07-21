@@ -1,6 +1,8 @@
 import { createClient } from "@/utils/supabase/server";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 // Smart Tracking Link generator
 function getTrackingUrl(carrier: string, trackingNumber: string): string | null {
   if (!trackingNumber || !carrier) return null;

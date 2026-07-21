@@ -10,7 +10,7 @@ export default function Home() {
       <div className="w-full max-w-sm flex flex-col items-start bg-jjwl-black rounded-none shadow-heavy p-8 border border-neutral-900">
         
         {/* Logo Container */}
-        <div className="relative w-full h-16 mb-8 flex justify-center items-center">
+        <div className="relative w-full h-16 mb-8 flex justify-center items-center pointer-events-none">
           <Image
             src="/logo.png"
             alt="JJWL-LCS Logo"

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { assignReceiver, removeReceiver } from "./actions";
 import { SubmitButton } from "@/components/SubmitButton";
 
+export const dynamic = "force-dynamic";
+
 export default async function EventDetailPage({
   params,
 }: {

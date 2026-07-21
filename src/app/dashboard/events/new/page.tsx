@@ -2,6 +2,8 @@ import Link from "next/link";
 import { createEvent } from "../actions";
 import { SubmitButton } from "@/components/SubmitButton";
 
+export const dynamic = "force-dynamic";
+
 export default function NewEventPage() {
   return (
     <div className="space-y-8 max-w-2xl mx-auto">

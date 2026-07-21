@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 import Link from "next/link";
 import { ExportButtons } from "@/components/ExportButtons";
 
+export const dynamic = "force-dynamic";
+
 interface SearchParams {
   event_id?: string;
   status?: string;

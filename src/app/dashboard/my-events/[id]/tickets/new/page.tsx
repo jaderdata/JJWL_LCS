@@ -2,6 +2,8 @@ import { createClient } from "@/utils/supabase/server";
 import { openTicket } from "../actions";
 import { TicketFormClient } from "./TicketFormClient";
 
+export const dynamic = "force-dynamic";
+
 export default async function NewTicketPage({
   params,
   searchParams,

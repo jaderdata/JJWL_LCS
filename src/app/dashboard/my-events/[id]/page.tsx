@@ -2,6 +2,8 @@ import { createClient } from "@/utils/supabase/server";
 import { updateItemStatus } from "./actions";
 import { ReceiverClientView } from "./ReceiverClientView";
 
+export const dynamic = "force-dynamic";
+
 export default async function ReceiverEventPage({
   params,
 }: {

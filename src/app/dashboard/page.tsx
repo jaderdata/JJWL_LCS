@@ -4,6 +4,8 @@ import { DashboardFilterBar } from "@/components/DashboardFilterBar";
 import { Suspense } from "react";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 interface SearchParams {
   event_id?: string;
   state?: string;

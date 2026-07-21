@@ -1,6 +1,7 @@
 import { createClient } from "@/utils/supabase/server";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
 
 export default async function EventsPage() {
   const supabase = await createClient();
